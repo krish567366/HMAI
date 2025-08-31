@@ -1,0 +1,130 @@
+site_name: Hyper-Material AI (HMAI) Documentation
+site_description: AI framework for inventing new classes of matter through generative quantum field theory
+site_author: HMAI Research Team
+site_url: https://hmai.dev
+
+# Repository
+repo_name: HMAI-Framework
+repo_url: https://github.com/hmai/framework
+
+# Theme Configuration
+theme:
+  name: material
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - toc.integrate
+    - content.code.annotate
+    - content.tabs.link
+  
+  font:
+    text: Roboto
+    code: Roboto Mono
+  
+  icon:
+    logo: material/atom
+    repo: fontawesome/brands/github
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.arithmatex:
+      generic: true
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+
+# Plugins
+plugins:
+  - search
+  - mermaid2
+
+# Extra JavaScript for MathJax
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+# Extra CSS
+extra_css:
+  - stylesheets/extra.css
+
+# Navigation
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: getting-started/installation.md
+    - Quick Start: getting-started/quickstart.md
+  
+  - Theory & Methods:
+    - Quantum Field Foundations: theory/quantum-fields.md
+  
+  - Tutorials:
+    - Basic Workflow: tutorials/basic-workflow.md
+  
+  - API Reference:
+    - GQFT Engine: api/gqft.md
+    - MQB Compiler: api/mqb.md
+    - EAO Optimizer: api/eao.md
+    - Validation: api/validation.md
+  
+  - Examples:
+    - Negative Mass Materials: examples/negative-mass.md
+  
+  - Development:
+    - Contributing: development/contributing.md
+  
+  - Legal & IP:
+    - Licensing: legal/licensing.md
+
+# Extra
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/hmai
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/hmai_dev
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/company/hmai
+  
+  version:
+    provider: mike
+    default: stable
